@@ -1,0 +1,677 @@
+[
+  {
+    "id": "130746043",
+    "city": "Екатеринбург",
+    "name": "Региональный менеджер по продажам автошин и дисков",
+    "url": "https://hh.ru/vacancy/130746043",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "4055736"
+  },
+  {
+    "id": "130751579",
+    "city": "Самара",
+    "name": "Менеджер по продажам",
+    "url": "https://hh.ru/vacancy/130751579",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "4055736"
+  },
+  {
+    "id": "130472315",
+    "city": "Воронеж",
+    "name": "Менеджер по продажам",
+    "url": "https://hh.ru/vacancy/130472315",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "4055736"
+  },
+  {
+    "id": "130745921",
+    "city": "Киров (Кировская область)",
+    "name": "Региональный менеджер по продажам",
+    "url": "https://hh.ru/vacancy/130745921",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "4055736"
+  },
+  {
+    "id": "130488946",
+    "city": "Уфа",
+    "name": "Менеджер по продажам",
+    "url": "https://hh.ru/vacancy/130488946",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "4055736"
+  },
+  {
+    "id": "130396337",
+    "city": "Тольятти",
+    "name": "Менеджер по продажам",
+    "url": "https://hh.ru/vacancy/130396337",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "4055736"
+  },
+  {
+    "id": "130745984",
+    "city": "Нижний Новгород",
+    "name": "Региональный менеджер по продажам",
+    "url": "https://hh.ru/vacancy/130745984",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "4055736"
+  },
+  {
+    "id": "130399452",
+    "city": "Тольятти",
+    "name": "Программист 1C 8.0",
+    "url": "https://hh.ru/vacancy/130399452",
+    "salary_from": 150000,
+    "salary_to": 200000,
+    "employer_id": "4055736"
+  },
+  {
+    "id": "130706573",
+    "city": "Крекшино (Московская область)",
+    "name": "Кладовщик (Крекшино)",
+    "url": "https://hh.ru/vacancy/130706573",
+    "salary_from": 120000,
+    "salary_to": 120000,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130823827",
+    "city": "Москва",
+    "name": "Копирайтер (AI-копирайтинг)",
+    "url": "https://hh.ru/vacancy/130823827",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130704580",
+    "city": "Крекшино (Московская область)",
+    "name": "Оператор 1С / Оператор базы данных (Крекшино)",
+    "url": "https://hh.ru/vacancy/130704580",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130795681",
+    "city": "Зеленоград",
+    "name": "Грузчик (Рабочий поселок Андреевка)",
+    "url": "https://hh.ru/vacancy/130795681",
+    "salary_from": 86000,
+    "salary_to": 120000,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130077531",
+    "city": "Подольск (Московская область)",
+    "name": "Водитель - экспедитор (категории B)",
+    "url": "https://hh.ru/vacancy/130077531",
+    "salary_from": 110000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130712482",
+    "city": "Владимир",
+    "name": "Грузчик (ул. Добросельская)",
+    "url": "https://hh.ru/vacancy/130712482",
+    "salary_from": 55000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "128746883",
+    "city": "Подольск (Московская область)",
+    "name": "Водитель - экспедитор (категории B, C)",
+    "url": "https://hh.ru/vacancy/128746883",
+    "salary_from": 160000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130475779",
+    "city": "Владимир",
+    "name": "Водитель-экспедитор (ул. Добросельская)",
+    "url": "https://hh.ru/vacancy/130475779",
+    "salary_from": 65000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130486269",
+    "city": "Подольск (Московская область)",
+    "name": "Водитель дизельного погрузчика",
+    "url": "https://hh.ru/vacancy/130486269",
+    "salary_from": 110000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130123349",
+    "city": "Москва",
+    "name": "Контент-менеджер/Администратор интернет магазина",
+    "url": "https://hh.ru/vacancy/130123349",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "125135870",
+    "city": "Одинцово (Московская область)",
+    "name": "Водитель-экспедитор категории С (п. Крекшино)",
+    "url": "https://hh.ru/vacancy/125135870",
+    "salary_from": 160000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "129916458",
+    "city": "Крекшино (Московская область)",
+    "name": "Водитель-экспедитор категории B (Крекшино)",
+    "url": "https://hh.ru/vacancy/129916458",
+    "salary_from": 120000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130126417",
+    "city": "Иваново (Ивановская область)",
+    "name": "Продавец в шинный центр (г. Иваново)",
+    "url": "https://hh.ru/vacancy/130126417",
+    "salary_from": 80000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130705321",
+    "city": "Крекшино (Московская область)",
+    "name": "Подсобный рабочий (Крекшино)",
+    "url": "https://hh.ru/vacancy/130705321",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130699262",
+    "city": "Москва",
+    "name": "SMM-менеджер",
+    "url": "https://hh.ru/vacancy/130699262",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "128254201",
+    "city": "Подольск (Московская область)",
+    "name": "Разнорабочий (д.Бережки)",
+    "url": "https://hh.ru/vacancy/128254201",
+    "salary_from": 90000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130706953",
+    "city": "Крекшино (Московская область)",
+    "name": "Водитель погрузчика (Крекшино)",
+    "url": "https://hh.ru/vacancy/130706953",
+    "salary_from": 110000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130472241",
+    "city": "Колпино",
+    "name": "Грузчик-комплектовщик (Колпино)",
+    "url": "https://hh.ru/vacancy/130472241",
+    "salary_from": 88000,
+    "salary_to": 102000,
+    "employer_id": "120547"
+  },
+  {
+    "id": "129798447",
+    "city": "Подольск (Московская область)",
+    "name": "Водитель автобуса категории D",
+    "url": "https://hh.ru/vacancy/129798447",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130527191",
+    "city": "Раменское (Московская область)",
+    "name": "Автомеханик/автослесарь с навыками в шиномонтаже (Раменское)",
+    "url": "https://hh.ru/vacancy/130527191",
+    "salary_from": 120000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "129364800",
+    "city": "Москва",
+    "name": "Шиномонтажник (Носовихинское шоссе, 24)",
+    "url": "https://hh.ru/vacancy/129364800",
+    "salary_from": 100000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "128838906",
+    "city": "Москва",
+    "name": "Шиномонтажник (ул. Южнопортовая, 7с21)",
+    "url": "https://hh.ru/vacancy/128838906",
+    "salary_from": 85000,
+    "salary_to": 200000,
+    "employer_id": "120547"
+  },
+  {
+    "id": "129856345",
+    "city": "Ростов-на-Дону",
+    "name": "Уборщица / Уборщик (Малиновского, 23г)",
+    "url": "https://hh.ru/vacancy/129856345",
+    "salary_from": 25000,
+    "salary_to": 25000,
+    "employer_id": "120547"
+  },
+  {
+    "id": "129928386",
+    "city": "Москва",
+    "name": "Senior DevOps-инженер",
+    "url": "https://hh.ru/vacancy/129928386",
+    "salary_from": 0,
+    "salary_to": 350000,
+    "employer_id": "120547"
+  },
+  {
+    "id": "128490363",
+    "city": "Апрелевка (Московская область)",
+    "name": "Водитель-экспедитор категории С",
+    "url": "https://hh.ru/vacancy/128490363",
+    "salary_from": 160000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "128610477",
+    "city": "Москва",
+    "name": "Менеджер программы лояльности",
+    "url": "https://hh.ru/vacancy/128610477",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "122314091",
+    "city": "Крекшино (Московская область)",
+    "name": "Водитель-экспедитор категории С (п. Крекшино)",
+    "url": "https://hh.ru/vacancy/122314091",
+    "salary_from": 160000,
+    "salary_to": 0,
+    "employer_id": "120547"
+  },
+  {
+    "id": "130310380",
+    "city": "Москва",
+    "name": "Классный руководитель в онлайн-школу",
+    "url": "https://hh.ru/vacancy/130310380",
+    "salary_from": 50000,
+    "salary_to": 65000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130296661",
+    "city": "Москва",
+    "name": "Менеджер по работе с персоналом",
+    "url": "https://hh.ru/vacancy/130296661",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130348804",
+    "city": "Чебоксары",
+    "name": "Куратор в учебный центр",
+    "url": "https://hh.ru/vacancy/130348804",
+    "salary_from": 40000,
+    "salary_to": 50000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130634310",
+    "city": "Тюмень",
+    "name": "Менеджер по работе с абитуриентами Skypro Колледж",
+    "url": "https://hh.ru/vacancy/130634310",
+    "salary_from": 0,
+    "salary_to": 175000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "129643746",
+    "city": "Чебоксары",
+    "name": "Менеджер по работе с абитуриентами",
+    "url": "https://hh.ru/vacancy/129643746",
+    "salary_from": 0,
+    "salary_to": 110000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130568945",
+    "city": "Москва",
+    "name": "Методист образовательных программ",
+    "url": "https://hh.ru/vacancy/130568945",
+    "salary_from": 70000,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130572009",
+    "city": "Москва",
+    "name": "Образовательный продакт-менеджер",
+    "url": "https://hh.ru/vacancy/130572009",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130643197",
+    "city": "Москва",
+    "name": "Директор филиала",
+    "url": "https://hh.ru/vacancy/130643197",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130162049",
+    "city": "Москва",
+    "name": "Менеджер по продажам курсов по нейросетям (AI)",
+    "url": "https://hh.ru/vacancy/130162049",
+    "salary_from": 150000,
+    "salary_to": 300000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130827911",
+    "city": "Санкт-Петербург",
+    "name": "Менеджер по продажам курсов на вводном уроке (английский язык)",
+    "url": "https://hh.ru/vacancy/130827911",
+    "salary_from": 70000,
+    "salary_to": 190000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130260603",
+    "city": "Санкт-Петербург",
+    "name": "Продакт менеджер (реферальная программа)",
+    "url": "https://hh.ru/vacancy/130260603",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130431307",
+    "city": "Москва",
+    "name": "Менеджер продукта (детское образование)",
+    "url": "https://hh.ru/vacancy/130431307",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130836050",
+    "city": "Чебоксары",
+    "name": "Менеджер по продажам в Singularity",
+    "url": "https://hh.ru/vacancy/130836050",
+    "salary_from": 0,
+    "salary_to": 110000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130398642",
+    "city": "Воронеж",
+    "name": "Менеджер по продажам в кампусе Skypro Колледж",
+    "url": "https://hh.ru/vacancy/130398642",
+    "salary_from": 0,
+    "salary_to": 175000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130598479",
+    "city": "Санкт-Петербург",
+    "name": "Финансовый контролёр",
+    "url": "https://hh.ru/vacancy/130598479",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130280560",
+    "city": "Москва",
+    "name": "Продюсер образовательного контента",
+    "url": "https://hh.ru/vacancy/130280560",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "129289737",
+    "city": "Москва",
+    "name": "Менеджер по работе с ключевыми клиентами",
+    "url": "https://hh.ru/vacancy/129289737",
+    "salary_from": 195000,
+    "salary_to": 300000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130238068",
+    "city": "Москва",
+    "name": "Менеджер по работе с действующими клиентами (удержание)",
+    "url": "https://hh.ru/vacancy/130238068",
+    "salary_from": 60000,
+    "salary_to": 100000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "129205378",
+    "city": "Москва",
+    "name": "Менеджер по продажам образовательных программ",
+    "url": "https://hh.ru/vacancy/129205378",
+    "salary_from": 0,
+    "salary_to": 300000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130238372",
+    "city": "Иркутск",
+    "name": "Представитель онлайн-школы",
+    "url": "https://hh.ru/vacancy/130238372",
+    "salary_from": 80000,
+    "salary_to": 150000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130543664",
+    "city": "Санкт-Петербург",
+    "name": "Product Marketing Manager (Exams)",
+    "url": "https://hh.ru/vacancy/130543664",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130260581",
+    "city": "Санкт-Петербург",
+    "name": "СRM - менеджер (реферальная программа)",
+    "url": "https://hh.ru/vacancy/130260581",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130323030",
+    "city": "Москва",
+    "name": "Директор по продажам",
+    "url": "https://hh.ru/vacancy/130323030",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130593770",
+    "city": "Чебоксары",
+    "name": "Юрист по договорной работе",
+    "url": "https://hh.ru/vacancy/130593770",
+    "salary_from": 0,
+    "salary_to": 100000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130197442",
+    "city": "Москва",
+    "name": "Менеджер по продажам курсов английского",
+    "url": "https://hh.ru/vacancy/130197442",
+    "salary_from": 70000,
+    "salary_to": 190000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130647112",
+    "city": "Москва",
+    "name": "Руководитель технического факультета SkyPro",
+    "url": "https://hh.ru/vacancy/130647112",
+    "salary_from": 0,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "129234830",
+    "city": "Москва",
+    "name": "Менеджер по продажам на вводном уроке",
+    "url": "https://hh.ru/vacancy/129234830",
+    "salary_from": 50000,
+    "salary_to": 75000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130424172",
+    "city": "Чебоксары",
+    "name": "Куратор учебного центра (оффлайн)",
+    "url": "https://hh.ru/vacancy/130424172",
+    "salary_from": 55000,
+    "salary_to": 0,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130081772",
+    "city": "Москва",
+    "name": "Менеджер по работе с корпоративными клиентами (B2B)",
+    "url": "https://hh.ru/vacancy/130081772",
+    "salary_from": 120000,
+    "salary_to": 220000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130162912",
+    "city": "Казань",
+    "name": "Менеджер по продажам со знанием английского языка",
+    "url": "https://hh.ru/vacancy/130162912",
+    "salary_from": 70000,
+    "salary_to": 190000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130827817",
+    "city": "Самара",
+    "name": "Менеджер по продажам со знанием английского языка (онлайн-уроки)",
+    "url": "https://hh.ru/vacancy/130827817",
+    "salary_from": 70000,
+    "salary_to": 190000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "129289829",
+    "city": "Москва",
+    "name": "Key Account Manager",
+    "url": "https://hh.ru/vacancy/129289829",
+    "salary_from": 195000,
+    "salary_to": 300000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130135012",
+    "city": "Москва",
+    "name": "Онлайн-репетитор китайского языка",
+    "url": "https://hh.ru/vacancy/130135012",
+    "salary_from": 0,
+    "salary_to": 146000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "129225771",
+    "city": "Санкт-Петербург",
+    "name": "Менеджер по продажам на вводном уроке",
+    "url": "https://hh.ru/vacancy/129225771",
+    "salary_from": 50000,
+    "salary_to": 75000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130288629",
+    "city": "Москва",
+    "name": "Sales development representative",
+    "url": "https://hh.ru/vacancy/130288629",
+    "salary_from": 120000,
+    "salary_to": 220000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130240669",
+    "city": "Краснодар",
+    "name": "Менеджер по продажам курсов информатики (вводный урок)",
+    "url": "https://hh.ru/vacancy/130240669",
+    "salary_from": 50000,
+    "salary_to": 75000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130082099",
+    "city": "Москва",
+    "name": "Менеджер по привлечению корпоративных клиентов",
+    "url": "https://hh.ru/vacancy/130082099",
+    "salary_from": 120000,
+    "salary_to": 220000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130132943",
+    "city": "Москва",
+    "name": "Преподаватель корейского языка",
+    "url": "https://hh.ru/vacancy/130132943",
+    "salary_from": 0,
+    "salary_to": 130000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130305116",
+    "city": "Москва",
+    "name": "Менеджер по продажам в сфере образования",
+    "url": "https://hh.ru/vacancy/130305116",
+    "salary_from": 0,
+    "salary_to": 300000,
+    "employer_id": "1122462"
+  },
+  {
+    "id": "130708308",
+    "city": "Тольятти",
+    "name": "Репетитор по физике (готовая программа)",
+    "url": "https://hh.ru/vacancy/130708308",
+    "salary_from": 0,
+    "salary_to": 120000,
+    "employer_id": "1122462"
+  }
+]
